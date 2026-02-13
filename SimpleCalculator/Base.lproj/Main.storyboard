@@ -17,82 +17,99 @@
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
                             <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" misplaced="YES" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="line" placeholder="First Number" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="fod-VM-heW">
-                                <rect key="frame" x="55" y="118" width="282" height="34"/>
+                                <rect key="frame" x="55" y="214" width="282" height="34"/>
                                 <constraints>
-                                    <constraint firstAttribute="height" constant="34" id="BTD-I5-34m"/>
+                                    <constraint firstAttribute="height" constant="34" id="rR6-am-d9K"/>
                                 </constraints>
                                 <fontDescription key="fontDescription" type="system" pointSize="14"/>
                                 <textInputTraits key="textInputTraits"/>
                             </textField>
                             <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" misplaced="YES" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="line" placeholder="Second Number" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="SMK-Vi-oci">
-                                <rect key="frame" x="55" y="188" width="282" height="34"/>
+                                <rect key="frame" x="55" y="284" width="282" height="34"/>
                                 <constraints>
-                                    <constraint firstAttribute="height" constant="34" id="ucy-4l-ZnP"/>
+                                    <constraint firstAttribute="height" constant="34" id="AtH-O5-uBE"/>
                                 </constraints>
                                 <fontDescription key="fontDescription" type="system" pointSize="14"/>
                                 <textInputTraits key="textInputTraits"/>
                             </textField>
                             <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="R4u-Uc-faI">
-                                <rect key="frame" x="55" y="255" width="35" height="35"/>
+                                <rect key="frame" x="55" y="351" width="35" height="35"/>
                                 <constraints>
-                                    <constraint firstAttribute="width" constant="35" id="pKO-TR-mAf"/>
+                                    <constraint firstAttribute="width" constant="35" id="ZW1-VG-vtA"/>
                                 </constraints>
                                 <state key="normal" title="Button"/>
                                 <buttonConfiguration key="configuration" style="plain" title="+"/>
+                                <connections>
+                                    <action selector="sumClicked:" destination="BYZ-38-t0r" eventType="touchUpInside" id="47C-yw-hhd"/>
+                                </connections>
                             </button>
                             <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="neX-Vd-tDx">
-                                <rect key="frame" x="227" y="255" width="32" height="35"/>
+                                <rect key="frame" x="227" y="351" width="32" height="35"/>
                                 <constraints>
-                                    <constraint firstAttribute="width" constant="32" id="MGQ-ah-CXs"/>
+                                    <constraint firstAttribute="width" constant="32" id="XDK-Im-Jer"/>
                                 </constraints>
                                 <state key="normal" title="Button"/>
                                 <buttonConfiguration key="configuration" style="plain" title="*"/>
+                                <connections>
+                                    <action selector="multiplyClicked:" destination="BYZ-38-t0r" eventType="touchUpInside" id="yX6-3V-4gj"/>
+                                </connections>
                             </button>
                             <button opaque="NO" contentMode="scaleToFill" misplaced="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Pv9-LZ-Qov">
-                                <rect key="frame" x="308" y="255" width="29" height="35"/>
+                                <rect key="frame" x="308" y="351" width="29" height="35"/>
                                 <state key="normal" title="Button"/>
                                 <buttonConfiguration key="configuration" style="plain" title="/"/>
+                                <connections>
+                                    <action selector="divideClicked:" destination="BYZ-38-t0r" eventType="touchUpInside" id="m93-kK-DhA"/>
+                                </connections>
                             </button>
                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" misplaced="YES" text="Label" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="nIj-mf-g1F">
-                                <rect key="frame" x="55" y="317" width="282" height="94"/>
+                                <rect key="frame" x="55" y="413" width="282" height="94"/>
                                 <fontDescription key="fontDescription" type="system" pointSize="17"/>
                                 <nil key="textColor"/>
                                 <nil key="highlightedColor"/>
                             </label>
                             <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="LMf-ej-K6g">
-                                <rect key="frame" x="144" y="255" width="32" height="35"/>
+                                <rect key="frame" x="144" y="351" width="32" height="35"/>
                                 <constraints>
-                                    <constraint firstAttribute="width" constant="32" id="JZr-f5-Rau"/>
+                                    <constraint firstAttribute="width" constant="32" id="tac-3b-APq"/>
                                 </constraints>
                                 <state key="normal" title="Button"/>
                                 <buttonConfiguration key="configuration" style="plain" title="-"/>
+                                <connections>
+                                    <action selector="minusClicked:" destination="BYZ-38-t0r" eventType="touchUpInside" id="ktg-9c-yXv"/>
+                                </connections>
                             </button>
                         </subviews>
                         <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
                         <color key="backgroundColor" systemColor="systemBackgroundColor"/>
                         <constraints>
-                            <constraint firstItem="Pv9-LZ-Qov" firstAttribute="trailing" secondItem="nIj-mf-g1F" secondAttribute="trailing" id="2cS-Wy-Ods"/>
-                            <constraint firstItem="fod-VM-heW" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" id="4Ac-Ly-38Z"/>
-                            <constraint firstItem="SMK-Vi-oci" firstAttribute="leading" secondItem="R4u-Uc-faI" secondAttribute="leading" id="5SB-d5-G8s"/>
-                            <constraint firstItem="Pv9-LZ-Qov" firstAttribute="leading" secondItem="neX-Vd-tDx" secondAttribute="trailing" constant="49" id="6sp-MJ-bgy"/>
-                            <constraint firstItem="R4u-Uc-faI" firstAttribute="leading" secondItem="nIj-mf-g1F" secondAttribute="leading" id="DCo-2I-72u"/>
-                            <constraint firstItem="neX-Vd-tDx" firstAttribute="baseline" secondItem="Pv9-LZ-Qov" secondAttribute="baseline" id="FGT-lZ-AdI"/>
-                            <constraint firstItem="LMf-ej-K6g" firstAttribute="baseline" secondItem="neX-Vd-tDx" secondAttribute="baseline" id="FPK-DH-0J8"/>
-                            <constraint firstItem="SMK-Vi-oci" firstAttribute="top" secondItem="fod-VM-heW" secondAttribute="bottom" constant="36" id="LD6-Eu-xd9"/>
-                            <constraint firstItem="fod-VM-heW" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="55" id="LFQ-wN-AC7"/>
-                            <constraint firstItem="fod-VM-heW" firstAttribute="trailing" secondItem="SMK-Vi-oci" secondAttribute="trailing" id="Of5-D2-UfM"/>
-                            <constraint firstItem="neX-Vd-tDx" firstAttribute="leading" secondItem="LMf-ej-K6g" secondAttribute="trailing" constant="51" id="Ppj-Ev-421"/>
-                            <constraint firstItem="SMK-Vi-oci" firstAttribute="trailing" secondItem="Pv9-LZ-Qov" secondAttribute="trailing" id="SHN-pN-Qet"/>
-                            <constraint firstItem="LMf-ej-K6g" firstAttribute="leading" secondItem="R4u-Uc-faI" secondAttribute="trailing" constant="54" id="TdJ-0m-19D"/>
-                            <constraint firstItem="R4u-Uc-faI" firstAttribute="baseline" secondItem="LMf-ej-K6g" secondAttribute="baseline" id="X8w-Me-ooS"/>
-                            <constraint firstItem="fod-VM-heW" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="ZUE-pN-PK3"/>
-                            <constraint firstItem="fod-VM-heW" firstAttribute="leading" secondItem="SMK-Vi-oci" secondAttribute="leading" id="cNl-Fd-BsD"/>
-                            <constraint firstItem="LMf-ej-K6g" firstAttribute="baseline" secondItem="R4u-Uc-faI" secondAttribute="firstBaseline" id="mPJ-As-tBQ"/>
-                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="bottom" secondItem="nIj-mf-g1F" secondAttribute="bottom" constant="373" id="qKn-48-qgE"/>
-                            <constraint firstItem="nIj-mf-g1F" firstAttribute="top" secondItem="R4u-Uc-faI" secondAttribute="bottom" constant="27" id="tDy-PZ-ZGk"/>
-                            <constraint firstItem="R4u-Uc-faI" firstAttribute="top" secondItem="SMK-Vi-oci" secondAttribute="bottom" constant="33" id="tFh-uO-9kh"/>
+                            <constraint firstItem="Pv9-LZ-Qov" firstAttribute="trailing" secondItem="nIj-mf-g1F" secondAttribute="trailing" id="0BD-tE-2H0"/>
+                            <constraint firstItem="fod-VM-heW" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="2uV-y7-95Z"/>
+                            <constraint firstItem="LMf-ej-K6g" firstAttribute="baseline" secondItem="neX-Vd-tDx" secondAttribute="baseline" id="5aX-Jt-J21"/>
+                            <constraint firstItem="R4u-Uc-faI" firstAttribute="baseline" secondItem="LMf-ej-K6g" secondAttribute="baseline" id="5tL-5X-iuf"/>
+                            <constraint firstItem="SMK-Vi-oci" firstAttribute="leading" secondItem="R4u-Uc-faI" secondAttribute="leading" id="6a6-7t-Eje"/>
+                            <constraint firstItem="R4u-Uc-faI" firstAttribute="leading" secondItem="nIj-mf-g1F" secondAttribute="leading" id="725-ZD-fJD"/>
+                            <constraint firstItem="Pv9-LZ-Qov" firstAttribute="leading" secondItem="neX-Vd-tDx" secondAttribute="trailing" constant="49" id="7Yk-26-4pE"/>
+                            <constraint firstItem="R4u-Uc-faI" firstAttribute="top" secondItem="SMK-Vi-oci" secondAttribute="bottom" constant="33" id="D1z-0w-J9d"/>
+                            <constraint firstItem="fod-VM-heW" firstAttribute="trailing" secondItem="SMK-Vi-oci" secondAttribute="trailing" id="Ia2-v5-vR3"/>
+                            <constraint firstItem="neX-Vd-tDx" firstAttribute="leading" secondItem="LMf-ej-K6g" secondAttribute="trailing" constant="51" id="Oqw-Ek-nOu"/>
+                            <constraint firstItem="nIj-mf-g1F" firstAttribute="top" secondItem="R4u-Uc-faI" secondAttribute="bottom" constant="27" id="RwX-R5-bIa"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="bottom" secondItem="nIj-mf-g1F" secondAttribute="bottom" constant="277" id="VZC-9c-HIG"/>
+                            <constraint firstItem="neX-Vd-tDx" firstAttribute="baseline" secondItem="Pv9-LZ-Qov" secondAttribute="baseline" id="Zl9-hr-hSw"/>
+                            <constraint firstItem="fod-VM-heW" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="55" id="dWr-aD-xDE"/>
+                            <constraint firstItem="SMK-Vi-oci" firstAttribute="trailing" secondItem="Pv9-LZ-Qov" secondAttribute="trailing" id="gp9-Wq-0Aq"/>
+                            <constraint firstItem="LMf-ej-K6g" firstAttribute="baseline" secondItem="R4u-Uc-faI" secondAttribute="firstBaseline" id="hgk-ut-LG3"/>
+                            <constraint firstItem="LMf-ej-K6g" firstAttribute="leading" secondItem="R4u-Uc-faI" secondAttribute="trailing" constant="54" id="pHN-gn-lNc"/>
+                            <constraint firstItem="fod-VM-heW" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" constant="96" id="q9v-B0-bdp"/>
+                            <constraint firstItem="fod-VM-heW" firstAttribute="leading" secondItem="SMK-Vi-oci" secondAttribute="leading" id="qvo-xB-Czp"/>
+                            <constraint firstItem="SMK-Vi-oci" firstAttribute="top" secondItem="fod-VM-heW" secondAttribute="bottom" constant="36" id="ybG-KH-gNi"/>
                         </constraints>
                     </view>
+                    <connections>
+                        <outlet property="firstNumber" destination="fod-VM-heW" id="hxT-As-noe"/>
+                        <outlet property="resultLabel" destination="nIj-mf-g1F" id="thl-M6-CCW"/>
+                        <outlet property="secondNumber" destination="SMK-Vi-oci" id="ph9-AU-549"/>
+                    </connections>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
             </objects>

@@ -9,11 +9,54 @@ import UIKit
 
 class ViewController: UIViewController {
 
+    
+    @IBOutlet weak var firstNumber: UITextField!
+    @IBOutlet weak var secondNumber: UITextField!
+    @IBOutlet weak var resultLabel: UILabel!
+    var result = 0
+    
     override func viewDidLoad() {
         super.viewDidLoad()
-        // Do any additional setup after loading the view.
     }
 
+    @IBAction func sumClicked(_ sender: Any) {
+        if let fNumber = Int(firstNumber.text!) {
+            if let sNumber = Int(secondNumber.text!) {
 
+                
+                result = fNumber + sNumber
+                resultLabel.text = String(result)
+            }
+        }
+    }
+    
+    @IBAction func minusClicked(_ sender: Any) {
+        if let fNumber = Int(firstNumber.text!) {
+            if let sNumber = Int(secondNumber.text!) {
+                
+                result = fNumber - sNumber
+                resultLabel.text = String(result)
+            }
+        }
+    }
+    
+    @IBAction func multiplyClicked(_ sender: Any) {
+        if let fNumber = Int(firstNumber.text!) {
+            if let sNumber = Int(secondNumber.text!) {
+                
+                result = fNumber * sNumber
+                resultLabel.text = String(result)
+            }
+        }
+    }
+    
+    @IBAction func divideClicked(_ sender: Any) {
+        if let fNumber = Int(firstNumber.text!) {
+            if let sNumber = Int(secondNumber.text!) {
+                
+                result = fNumber / sNumber
+                resultLabel.text = String(result)
+            }
+        }
+    }
 }
-
